@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HabitBloom | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<header class="header">
+  <h2>HabitBloom 🌼</h2>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+
+  <!-- Mood Section -->
+  <div class="card">
+    <h3>Your Mood Today</h3>
+    <select id="moodSelect" aria-label="Select your mood">
+
+      <option value="Happy">😄 Happy</option>
+      <option value="Sad">😔 Sad</option>
+      <option value="Stressed">😣 Stressed</option>
+      <option value="Excited">🤩 Excited</option>
+    </select>
+    <button class="btn" onclick="saveMood()">Save Mood</button>
+    <p id="quote" class="quote"></p>
+  </div>
+
+  <!-- Habit Section -->
+  <div class="card">
+    <h3>Your Habits</h3>
+
+    <div class="habit-add">
+      <input id="habitInput" placeholder="New Habit">
+      <button class="btn small" onclick="addHabit()">Add</button>
+    </div>
+
+    <div id="habitList"></div>
+  </div>
+
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
+
